@@ -3,5 +3,5 @@
 ## Table of Contents
 - [Docs](https://render-engine.readthedocs.io/en/latest/)
 - [Code](https://github.com/render-engine/render-engine)
-- [Extensions](./extensions)
+- [Plugins](./plugins)
 - [Themes](.themes)
