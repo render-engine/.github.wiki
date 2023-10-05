@@ -22,3 +22,4 @@ Loads TailwindCSS and generates your tailwind-template based on your output.
 This plugin allows you to quickly embed a Youtube video into your page by adding the youtube link to the page on its own line.
 
 ### [Internationalization (i18n)](https://github.com/kjaymiller/render-engine-i18n) - by [kjaymiller](https://github.com/kjaymiller)
+Create versions of your site in multiple languages.
