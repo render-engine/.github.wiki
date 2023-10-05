@@ -20,3 +20,5 @@ Loads TailwindCSS and generates your tailwind-template based on your output.
 
 ### [YouTube Link Embed](https://github.com/kjaymiller/render-engine-youtube-link-embed) - by [kjaymiller](https://github.com/kjaymiller)
 This plugin allows you to quickly embed a Youtube video into your page by adding the youtube link to the page on its own line.
+
+### [Internationalization (i18n)](https://github.com/kjaymiller/render-engine-i18n) - by [kjaymiller](https://github.com/kjaymiller)
