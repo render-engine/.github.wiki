@@ -15,5 +15,5 @@ Creates an aggregate RSS feed of multiple feeds.
 ### [RSS Collections](https://github.com/kjaymiller/render-engine-rss) - by [kjaymiller](https://github.com/kjaymiller)
 Creates a collection of pages based on the results of an RSS Feed. Great for podcast sites!
 
-### [Render Engine JSON Collections](https://github.com/kjaymiller/render-engine-rss) - by [kjaymiller](https://github.com/kjaymiller)
-Creates a collection of pages based on the results of an RSS Feed. Great for podcast sites!
+### [Render Engine JSON](https://github.com/kjaymiller/render-engine-json) - by [kjaymiller](https://github.com/kjaymiller)
+Creates a collection of pages based on an RSS Feed. Great for podcast sites!
