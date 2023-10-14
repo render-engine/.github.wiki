@@ -82,13 +82,11 @@ site_vars: dict = {
 }
 ```
 
-Common site-vars
-
+### Commonly Used Site Vars
 While you have any site variables passed into your `Site`, there are a lot of conventions that render-engine recommends so that it's easier for users to swap between themes.
 
 For how to best add your settings, visit the [Getting Started - Simple Site Layout](https://render-engine.readthedocs.io/en/latest/getting-started/layout/) and the [site_vars best practices](https://github.com/render-engine/.github/wiki/Standards-and-Conventions#best-practices).
 
-### Commonly Used Site Vars
 ```python
 site_vars = {
     "NAVIGATION": [
