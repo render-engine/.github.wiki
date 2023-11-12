@@ -17,3 +17,6 @@ Creates a collection of pages based on the results of an RSS Feed. Great for pod
 
 ### [Render Engine JSON](https://github.com/kjaymiller/render-engine-json) - by [kjaymiller](https://github.com/kjaymiller)
 Creates a collection of pages based on an RSS Feed. Great for podcast sites!
+
+### [Render Engine CSV](https://github.com/mannyanebi/render-engine-csv) - by [mannyanebi](https://github.com/mannyanebi)
+Creates a page from the rows in a CSV file. Great for creating a list of products or a list of team members or just any list of things.
